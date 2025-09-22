@@ -9,7 +9,8 @@ Nerve pain scorches one day, tingles the next, and sometimes it just goes numb. 
 Neuropathy is tricky. It can happen for many reasons. Diabetes, accidents, circulation problems, or even medicines can hurt the nerves. Once nerves are damaged, the signals go wrong. That’s why legs may feel weak or sharp pain may shoot without warning.
 
 Sometimes it comes slowly, a little tingling here and there. Other times it hits fast and strong. Either way, it changes daily life.
-Getting Checked Early
+
+**Getting Checked Early**
 
 The tough part is that common painkillers don’t really solve it. They may dull the pain for a while, but the problem stays. Specialists know how to test deeper. Meeting a neuropathy doctor that Westchester families trust helps because you get answers. They find out what is behind the pain and guide you with a plan that fits your case, not somebody else’s.
 
